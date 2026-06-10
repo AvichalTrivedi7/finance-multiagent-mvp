@@ -2,7 +2,7 @@
 
 ### An agentic AI framework for loan decision-making — where specialist agents debate, disagree, and reach safer decisions together.
 
-> Built as a proof-of-concept for a Q1 research paper on multi-agent coordination, AI safety, and regulatory alignment in Indian financial services.
+> Built as a proof-of-concept for a research paper on multi-agent coordination, AI safety, and regulatory alignment in Indian financial services.
 
 ---
 
