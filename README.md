@@ -238,7 +238,7 @@ The fraud model's confusion matrix is printed during training so real numbers ar
 
 ## 🔬 Research Context
 
-This MVP is the first phase of a Q1 research paper on:
+This MVP is the first phase of a research paper on:
 
 - **Multi-agent coordination** in financial AI — measuring inter-agent agreement, conflict resolution rounds, and cascade error rates
 - **Safety as a first-class architectural layer** — aligned with RBI FREE-AI principles (August 2025) and SEBI AI/ML guidelines (June 2025)
