@@ -75,7 +75,7 @@ The central thesis: *"No single agent alone would have reached this decision —
 ### Prerequisites
 
 - Python 3.11.6
-- A free Gemini API key → [aistudio.google.com](https://aistudio.google.com) → "Get API key"
+- A free Groq API key → [console.groq.com](https://console.groq.com) → "API Keys" → "Create API Key" (no billing needed)
 - The Kaggle Credit Card Fraud dataset → [kaggle.com/datasets/mlg-ulb/creditcardfraud](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 
 ---
@@ -111,7 +111,7 @@ python -m spacy download en_core_web_lg
 Create a `.env` file in the project root:
 
 ```
-GEMINI_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
 ```
 
 ### 5️⃣ Add the Kaggle dataset
@@ -180,7 +180,7 @@ finance-multiagent-mvp/
 │
 ├── src/
 │   ├── pipeline.py               # run_decision() — the single entry point
-│   ├── llm_client.py             # Gemini SDK wrapper + retry + call ceiling
+│   ├── llm_client.py             # Groq SDK wrapper + retry + call ceiling
 │   ├── schemas.py                # Pydantic typed messages between agents
 │   │
 │   ├── agents/
@@ -215,7 +215,7 @@ finance-multiagent-mvp/
 
 | Layer | Tool | Why |
 |---|---|---|
-| LLM | Gemini 2.5 Flash | Free tier, fast, capable enough for narration |
+| LLM | Groq (Llama 3.3 70B / 3.1 8B) | Completely free tier, fast inference, no billing needed |
 | Credit Risk Model | scikit-learn GradientBoostingClassifier | Reproducible, auditable, no LLM math |
 | Fraud Model | scikit-learn IsolationForest | Unsupervised anomaly detection on real data |
 | PII Redaction | Microsoft Presidio + regex | Open-source, Indian identifier support |

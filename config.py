@@ -3,13 +3,13 @@ from pathlib import Path
 BASE_DIR = Path(__file__).parent
 
 # Model names — swap here to change globally
-# gemini-2.5-flash: free tier, confirmed working. gemini-2.5-pro requires paid.
-COORDINATOR_MODEL = "gemini-2.5-flash"
-COMPLIANCE_MODEL = "gemini-2.5-flash"
-RISK_MODEL = "gemini-2.5-flash"
-FRAUD_MODEL = "gemini-2.5-flash"
-ADVISORY_MODEL = "gemini-2.5-flash"
-SAFETY_MODEL = "gemini-2.5-flash"
+# Groq free tier: llama-3.3-70b-versatile (1,000 RPD), llama-3.1-8b-instant (14,400 RPD)
+COORDINATOR_MODEL = "llama-3.3-70b-versatile"
+COMPLIANCE_MODEL = "llama-3.3-70b-versatile"
+ADVISORY_MODEL = "llama-3.3-70b-versatile"
+RISK_MODEL = "llama-3.1-8b-instant"
+FRAUD_MODEL = "llama-3.1-8b-instant"
+SAFETY_MODEL = "llama-3.1-8b-instant"
 
 # Paths
 DATA_RAW = BASE_DIR / "data" / "raw"

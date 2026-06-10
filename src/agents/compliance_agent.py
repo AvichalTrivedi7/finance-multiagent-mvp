@@ -81,7 +81,7 @@ class ComplianceAgent(BaseAgent):
 
     def _load_rules(self):
         if self._rules is None:
-            with open(config.RULES_PATH) as f:
+            with open(config.RULES_PATH, encoding="utf-8") as f:
                 self._rules = json.load(f)
 
     def _retrieve_relevant_rules(self, request: dict[str, Any], top_k: int = 4) -> list[dict]:

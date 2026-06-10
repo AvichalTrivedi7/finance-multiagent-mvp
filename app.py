@@ -53,7 +53,7 @@ st.divider()
 # ── Load synthetic requests ───────────────────────────────────────────────────
 @st.cache_data
 def load_requests():
-    with open(config.LOAN_REQUESTS_PATH) as f:
+    with open(config.LOAN_REQUESTS_PATH, encoding="utf-8") as f:
         return json.load(f)
 
 requests = load_requests()
@@ -159,10 +159,10 @@ except Exception as exc:
 
 if error:
     st.error(f"Pipeline failed: {error}")
-    if "GEMINI_API_KEY" in error or "api_key" in error.lower():
+    if "GROQ_API_KEY" in error or "api_key" in error.lower():
         st.warning(
-            "Add your Gemini API key to the `.env` file in the project root. "
-            "Get a free key at https://aistudio.google.com"
+            "Add your Groq API key to the `.env` file in the project root. "
+            "Get a free key at https://console.groq.com"
         )
     st.stop()
 
