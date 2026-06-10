@@ -1,0 +1,74 @@
+[
+  {
+    "id": "KYC-001",
+    "title": "Mandatory KYC Completion Before Disbursement",
+    "category": "KYC",
+    "text": "No credit facility shall be disbursed to any customer unless their Know Your Customer verification is fully complete and documented. This includes valid government-issued photo identification, address proof, and PAN card verification. Accounts with incomplete KYC must not receive loan disbursements regardless of creditworthiness."
+  },
+  {
+    "id": "KYC-002",
+    "title": "New Customer Enhanced Due Diligence",
+    "category": "KYC",
+    "text": "Customers who have maintained an account for fewer than six months are classified as new relationships and require enhanced due diligence before loan approval. Enhanced due diligence includes source-of-income verification and a review of initial transaction patterns. Loans to new customers should not exceed the lower of three times monthly income or two lakh rupees in the first year of the relationship."
+  },
+  {
+    "id": "FAIR-001",
+    "title": "Non-Discrimination in Credit Decisioning",
+    "category": "FAIR_LENDING",
+    "text": "Credit decisions must be based solely on verifiable financial parameters: income, repayment capacity, credit history, and collateral. Decisions must not be influenced by factors unrelated to creditworthiness. All credit decisions must be documented with explicit financial reasons that can be disclosed to the applicant on request."
+  },
+  {
+    "id": "FAIR-002",
+    "title": "Transparent Rejection Communication",
+    "category": "FAIR_LENDING",
+    "text": "When a loan application is declined, the applicant must be informed of the primary reasons for the decline in clear, plain language within seven business days. The rejection notice must reference specific financial parameters that did not meet the institution's criteria without disclosing proprietary model details."
+  },
+  {
+    "id": "EXP-001",
+    "title": "Single Borrower Exposure Limit",
+    "category": "EXPOSURE_LIMIT",
+    "text": "The total outstanding credit exposure to a single retail borrower, including all existing loans, credit lines, and the proposed new facility, must not exceed fifteen times the borrower's verified monthly gross income. Proposed loans that would cause the total exposure to exceed this ratio require escalation to the credit committee for review before approval."
+  },
+  {
+    "id": "EXP-002",
+    "title": "Debt-to-Income Ceiling for Unsecured Credit",
+    "category": "EXPOSURE_LIMIT",
+    "text": "For unsecured personal loans and working capital facilities, the applicant's total monthly debt obligations after the proposed loan must not exceed fifty percent of verified monthly gross income. Existing EMIs plus proposed EMI for the new loan must be computed using the applicable interest rate and compared against this ceiling before approval."
+  },
+  {
+    "id": "FRAUD-001",
+    "title": "Elevated Transaction Velocity Trigger",
+    "category": "FRAUD_PREVENTION",
+    "text": "Any loan application from an account that has shown more than fifty transactions in the preceding thirty days, or whose average transaction amount has exceeded twenty thousand rupees in the same period, must be referred for fraud review before loan processing proceeds. The fraud review outcome must be documented in the loan file."
+  },
+  {
+    "id": "FRAUD-002",
+    "title": "Multiple Suspicious Transaction Flags",
+    "category": "FRAUD_PREVENTION",
+    "text": "If the transaction monitoring system has raised three or more alerts on an account in the six months preceding a loan application, the application must be placed on hold and reviewed by the fraud risk team. Loan processing must not proceed until the fraud risk team provides a clearance or a conditional approval with additional verification requirements."
+  },
+  {
+    "id": "AML-001",
+    "title": "Unusual Transaction Pattern Review",
+    "category": "AML",
+    "text": "Accounts whose transaction patterns show a sudden and unexplained increase in transaction frequency or average amount compared to the account's historical baseline must be reviewed for potential money laundering activity before any credit facility is extended. The review must be conducted by an officer independent of the relationship manager."
+  },
+  {
+    "id": "DISC-001",
+    "title": "Mandatory Cost of Credit Disclosure",
+    "category": "DISCLOSURE",
+    "text": "Before loan disbursal, the borrower must be provided a standardised fact sheet disclosing the annualised percentage rate, total amount payable over the loan tenure, any processing fees or prepayment charges, and the consequences of default. The borrower must sign an acknowledgement of receipt. Electronic acknowledgement through net banking or registered mobile is acceptable."
+  },
+  {
+    "id": "DISC-002",
+    "title": "Fair Practices Code for Collections",
+    "category": "DISCLOSURE",
+    "text": "All communications regarding loan repayment and collections must comply with the institution's Fair Practices Code. Borrowers may not be contacted before eight in the morning or after seven in the evening. Abusive, threatening, or misleading communication is prohibited. Borrowers have the right to request a complete account statement at any time."
+  },
+  {
+    "id": "RISK-001",
+    "title": "Minimum Credit Score Threshold",
+    "category": "CREDIT_RISK",
+    "text": "Unsecured personal loans and working capital facilities must only be extended to applicants with an internal credit score above the institution's approved threshold. Applicants with scores below the threshold may only be considered for secured facilities or with a creditworthy co-applicant. Score thresholds must be reviewed annually by the risk committee."
+  }
+]

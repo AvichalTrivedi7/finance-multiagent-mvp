@@ -1,0 +1,15 @@
+.env
+data/raw/*.csv
+src/ml/models/*.pkl
+src/ml/models/*.joblib
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+runs.jsonl
+.pytest_cache/
